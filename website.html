@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Rock Paper Scissors</title>
+
+    <style>
+        body {
+            background-color: rgb(25, 25, 25);
+            color: white;
+            
+        }
+        .title{
+            font-size: 30px;
+            font-weight: bolder;
+        }
+
+        .img-game{
+            height: 50px;
+        }
+
+        .move-button{
+            background-color: transparent;
+            border: 3px solid white;
+            border-radius: 60px;
+            width: 120px;
+            height: 120px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .result{
+            font-size: 25px;
+            font-weight: bold;
+            margin-top: 50px;
+        }
+
+        .score{
+            margin-top: 60px;
+        }
+
+        .reset-score-button{
+            background-color: white;
+            border: none;
+            font-size: 15px;
+            padding: 8px 12px;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+
+
+<body>
+    <p class="title">Rock Paper Scissors</p>
+    <button class="move-button" onclick="
+      playGame('rock');
+    "><img src="game-images/rock-emoji.png" class="img-game"></button>
+
+    <button class="move-button" onclick="
+      playGame('paper');
+    "><img src="game-images/paper-emoji.png" class="img-game"></button>
+
+    <button class="move-button" onclick="
+      playGame('scissors');
+    "><img src="game-images/scissors-emoji.png" class="img-game"></button>
+
+    <p class="js-result result">You win.</p>
+    <p class="js-moves">
+        
+    </p>
+    <p class="js-score score"></p>
+
+    <button class="reset-score-button" onclick="resetScore()">Reset Score</button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
